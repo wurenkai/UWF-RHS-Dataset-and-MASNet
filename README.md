@@ -30,8 +30,7 @@
 **1. The proposed datasets (UWF-RHS).** </br>
 The UWF-RHS dataset is available [here](https://drive.google.com/file/d/1gxNBujh8OrCyZ3cjtM59ze50VL-sR9qw/view?usp=sharing). It should be noted:
 1. If you use the dataset, please cite the paper: https://doi.org/10.1109/JBHI.2024.3457512
-2. The UWF-RHS dataset may only be used for academic research, not for commercial purposes.
-3. If you can, please give us a like (Starred) for our GitHub project: https://github.com/wurenkai/UWF-RHS-Dataset-and-MASNet
+2. If you can, please give us a like (Starred) for our GitHub project: https://github.com/wurenkai/UWF-RHS-Dataset-and-MASNet
 
 
 https://github.com/wurenkai/UWF-RHS-Dataset-and-MASNet/assets/124028634/17a43a92-e421-4fae-bf61-1ce84b0eefca
